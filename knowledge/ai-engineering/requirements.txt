@@ -18,10 +18,7 @@ sentence-transformers==5.6.0
 tiktoken==0.8.0
 numpy==2.1.3
 
-# Agentic workflows (03-agentic-workflows)
-crewai==0.86.0
-crewai-tools==0.17.0
-duckduckgo-search==6.3.7
+# Agentic workflows: the CrewAI example has its own file, 03-agentic-workflows/requirements.txt
 
 # Shared
 pydantic==2.10.3

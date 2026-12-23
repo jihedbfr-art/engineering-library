@@ -1,0 +1,6 @@
+# For research_agent_crew.py only. Kept apart from ../requirements.txt because CrewAI 1.x
+# needs newer openai, pydantic and chromadb than the other examples are pinned to.
+# CrewAI brings chromadb 1.1 with it. Its open advisories concern the chromadb HTTP
+# server, which this example does not start.
+crewai==1.15.1
+duckduckgo-search==6.3.7

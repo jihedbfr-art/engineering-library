@@ -9,7 +9,7 @@ Uses DuckDuckGo search (no API key required) instead of a paid search API, so th
 runs end-to-end for anyone who clones the repo — swap in SerperDevTool or Tavily for
 production use, they're materially better search quality.
 
-Install: pip install -r ../requirements.txt
+Install: pip install -r requirements.txt   (in its own virtual environment)
 Run:     python research_agent_crew.py "impact of edge computing on telecom BSS platforms"
 """
 
